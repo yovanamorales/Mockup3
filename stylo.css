@@ -1,0 +1,373 @@
+*{
+    margin: 0;
+    padding:0;
+}
+.barraMenu1{
+    background-color: black;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100px;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.links {
+    display: flex;
+    gap: 60px;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    font-size: 2.5rem;
+}
+.links a{
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    font-size: 2.5rem;
+    color: white;
+    text-decoration: none;
+}
+
+#buscar{
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    font-size: 2.5rem;
+    background-color:white;
+    border: 2px solid #ccc;
+    width: 500px;
+    border-radius: 10px;
+    margin-right: 20px;
+}
+#enviar{
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    font-size: 2.5rem;
+    background-color:white;
+    border: 2px solid #ccc;
+    width: 150px;
+    border-radius: 10px;
+}
+
+#marcas{
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    font-size: 2.5rem;
+    background-color:white;
+    border: 2px solid #ccc;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+    width: 400px;
+    border-radius: 10px;
+    margin-right: 20px;
+}
+
+/* segunda Barra Titula Principal*/
+.Titulo{
+    display: flex;
+    flex-direction: row;
+    justify-content:space-between;
+    align-content: center;
+    align-items: center;
+    width: 100%;
+    height: 150px;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+h1{
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    font-size: 7rem;
+    background-color:white;
+    width: 500px;
+    margin-left: 80px;
+    font-weight: bold;
+}
+
+h2{
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    font-size: 5rem;
+    background-color:white;
+    width: 1200px;
+    margin-right: 60px;
+}
+
+.barraMenu2{
+    background-color: black;
+    display: flex;
+    flex-direction: row;
+    justify-content:flex-start;
+    align-content: center;
+    align-items: center;
+    width: 100%;
+    height: 130px;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+.links2 {
+    display: flex;
+    gap: 60px;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    font-size: 2.5rem;
+    margin-left: 80px;
+}
+.links2 a{
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    font-size: 2.5rem;
+    color: white;
+    text-decoration: none; 
+}
+
+
+/* Contenedor principal*/
+
+.principal{
+    width: 100%;
+    height: 1800px;
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    padding: auto;
+}
+
+.columna1{
+    display: flex;
+    flex-direction: column;
+    width: 20%;
+    height: 1800;
+    margin-left: 20px;
+    gap:30px
+}
+
+.box1{
+    width: 90%;
+    height: 330px;
+    border-color: black;
+    border: 2px solid black;
+    margin-top: 10px;
+    
+}
+.box2{
+    width: 90%;
+    height: 260px;
+    border-color: black;
+    border: 2px solid black;
+    margin-top: 10px;
+    
+}
+.box3{
+    width: 90%;
+    height: 240px;
+    border-color: black;
+    border: 2px solid black;
+    margin-top: 10px;
+    
+}
+.box4{
+    width: 90%;
+    height: 260px;
+    border-color: black;
+    border: 2px solid black;
+    margin-top: 10px;
+    
+}
+.box5{
+    width: 90%;
+    height: 300px;
+    border-color: black;
+    border: 2px solid black;
+    margin-top: 10px;
+}
+
+/* columna principal*/
+
+.columna2{
+    width: 79%;
+    height: 1800px;
+    display: flex;
+    flex-direction: column;
+    margin-top: 10px;
+}
+
+/* Contenido 1 columna2*/
+.caja1{
+    width: 99%;
+    height: 43%;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: 10px;
+}
+
+.caja1-1{
+    border-color: black;
+    border: 2px solid black;
+    width: 30%;
+    height: 98%; 
+}
+
+.imagen1{
+    width: 90%;
+    height: 550px;
+    border-color: black;
+    border: 2px solid black;
+    margin-top: 20px;
+    margin-left: 40px;
+}
+
+#parrafo3{
+    width: 80%;
+    height: 200px;
+}
+
+.cajanueva{
+    margin-left: 30px;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    font-size: 2.5rem;
+}
+
+
+/* --------------------------------*/
+
+/*contenido Columna 2 Caja2*/
+
+.caja1-2{
+    border-color: black;
+    border: 2px solid black;
+    width: 69%;
+    height: 98%;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-content: center;
+    gap: 30px;
+}
+
+.texto1{
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    font-size: 5rem;
+    margin-top: 20px;
+}
+
+.texto2{
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    font-size: 4rem;
+    margin-top: 20px;
+}
+
+.texto{
+    width: 75%;
+    height: 400px;
+    margin-left: 20px;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    font-size: 1.5rem;
+}
+
+.texto3{
+    margin-top: 10px;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    font-size: 3rem;
+}
+.texto4{
+    margin-left: 30px;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    font-size: 1.5rem;
+}
+
+.botones{
+    display: flex;
+    flex-direction: column;
+    justify-content:flex-start;
+    align-content: center;
+    margin-top: 50px;
+    gap: 20px;
+}
+
+#Request{
+    width: 280px;
+    height: 80px;
+    border-color: black;
+    border: 2px solid black;
+    border-radius: 10px;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    font-size: 1.8rem;
+}
+#View{
+    width: 280px;
+    height: 120px;
+    margin-top: 50px;
+    border-color: black;
+    border: 2px solid black;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    font-size: 1.8rem;
+}
+
+/* ----------------------------*/
+
+/* contenido 2 Columna 2*/
+
+
+.caja2{
+    width: 99%;
+    height: 56%;
+    display: flex;
+    flex-direction: row;
+    align-content: flex-start;
+    flex-wrap: wrap;
+    gap: 10px
+}
+
+.caja2-1{
+    border-color: black;
+    border: 2px solid black;
+    width: 30%;
+    height: 55%;
+}
+.caja2-2{
+    border-color: black;
+    border: 2px solid black;
+    width: 69%;
+    height: 55%;
+}
+
+.caja2-3{
+    border-color: black;
+    border: 2px solid black;
+    width: 99%;
+    height: 41%;
+    display: flex;
+    flex-direction: row;
+    align-content: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 60px;
+}
+    
+.caja2-3-1{
+    border-color: black;
+    border: 2px solid black;
+    width: 15%;
+    height: 75%;   
+}
+.caja2-3-2{
+    border-color: black;
+    border: 2px solid black;
+    width: 15%;
+    height: 75%;
+}
+
+.caja2-3-3{
+    border-color: black;
+    border: 2px solid black;
+    width: 15%;
+    height: 75%;
+}
+
+.caja2-3-4{
+    border-color: black;
+    border: 2px solid black;
+    width: 15%;
+    height: 75%;
+}
+
+.caja2-3-5{
+    border-color: black;
+    border: 2px solid black;
+    width: 15%;
+    height: 75%;
+}
